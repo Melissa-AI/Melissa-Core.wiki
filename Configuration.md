@@ -1,0 +1,1 @@
+Once you have successfully set up your development environment, open `profile.yaml` to customise the file and add details about yourself.
