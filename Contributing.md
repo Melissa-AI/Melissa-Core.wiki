@@ -1,0 +1,1 @@
+After forking `Melissa-AI/Melissa-Core` and making the appropriate changes, open an issue and a pull request. After testing the issue/pull request, your request will be merged.
