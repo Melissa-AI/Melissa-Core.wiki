@@ -94,11 +94,6 @@ how is weather?
 how's weather?
 ```
 
-Open Firefox:
-```
-open Firefox
-```
-
 Drop Melissa home after date:
 ```
 go to sleep
