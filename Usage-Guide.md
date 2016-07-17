@@ -16,9 +16,9 @@ note some text here
 
 Retrieve system status:
 ```
-How is the system?
-How are the systems?
-Status
+how is the system?
+how are the systems?
+status
 ```
 
 Play with lights:
