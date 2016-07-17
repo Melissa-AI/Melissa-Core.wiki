@@ -21,6 +21,12 @@ how are the systems?
 status
 ```
 
+Find your iPhone by ringing it:
+```
+find iPhone
+ring iPhone
+```
+
 Play with lights:
 ```
 its very dark
