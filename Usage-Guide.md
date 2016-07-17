@@ -21,6 +21,15 @@ how are the systems?
 status
 ```
 
+Know your horoscope:
+```
+tell future
+say something wise
+how is today
+how is the day
+horoscope
+```
+
 Find your iPhone by ringing it:
 ```
 find iPhone
