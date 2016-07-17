@@ -14,6 +14,13 @@ Take notes for later use:
 note some text here 
 ```
 
+Retrieve system status:
+```
+How is the system?
+How are the systems?
+Status
+```
+
 Play with lights:
 ```
 its very dark
