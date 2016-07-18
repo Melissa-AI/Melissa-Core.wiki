@@ -11,7 +11,7 @@ You will need to install [PortAudio](http://www.portaudio.com/download.html), [P
 git clone https://github.com/Melissa-AI/Melissa-Core.git
 cd Melissa-Core
 pip install -r requirements.txt
-cp memory.db.default memory.db
+cp data/memory.db.default data/memory.db
 brew install flac
 ```
 
