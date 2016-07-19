@@ -132,3 +132,8 @@ Drop Melissa home after date:
 go to sleep
 sleep
 ```
+
+Remove all traces of Melissa from your device:
+```
+self destruct
+```
