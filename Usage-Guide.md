@@ -36,6 +36,17 @@ find iPhone
 ring iPhone
 ```
 
+Know your iPhone battery level:
+```
+battery of my iPhone 
+iPhone battery
+```
+
+Know your system's uptime:
+```
+uptime
+```
+
 Play with lights:
 ```
 its very dark
