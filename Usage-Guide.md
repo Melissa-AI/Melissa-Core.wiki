@@ -47,6 +47,13 @@ Know your system's uptime:
 uptime
 ```
 
+List IP addresses and network interfaces:
+```
+ip
+ip address
+network address
+```
+
 Play with lights:
 ```
 its very dark
