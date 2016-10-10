@@ -1,1 +1,2 @@
-Once you have successfully set up your development environment, open `profile.json` to customise the file and add details about yourself.
+Melissa detects if you have a `profile.json` file present and runs a profile populator if you are using Melissa for the first time. The profile populator just asks for basic pieces of information that are crucial for the personalised running of the software. However, at a later stage, you can edit the `profile.json` file anytime to change your details and/or add the various API keys. Let us go through the various data entry fields of `profile.json` file:
+
