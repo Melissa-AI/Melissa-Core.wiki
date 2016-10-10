@@ -1,6 +1,7 @@
 Melissa
 ========
 
+- [[Home]]
 - [[Installation]]
 - [[Configuration]]
 - [[Usage Guide]]
