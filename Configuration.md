@@ -137,7 +137,7 @@ Location of the various action modules of Melissa, do not change this location u
 "stt": "google",
 ```
 
-There are four 
+There are four methods to give commands to Melissa namely `google`, `sphinx`, `keyboard` and `telegram`. These options can be assigned to `stt`. 
  
 ```
 "imgur": {
@@ -146,6 +146,10 @@ There are four
 }, 
 ```
 
+Imgur API details for the related modules.
+
 ```
 "telegram_username": "tanay1337",
 ```
+
+Your telegram username used to validate if the messages that are received by the bot are sent from your account.
