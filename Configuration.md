@@ -154,3 +154,5 @@ Name of the city where you reside in.
 ```
 
 Location of the various action modules of Melissa, do not change this location unless you know what you are doing.
+
+NOTE: You should NEVER store your passwords and other sensitive details in an unencrypted text file.
