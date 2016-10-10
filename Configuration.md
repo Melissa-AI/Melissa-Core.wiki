@@ -21,4 +21,131 @@ During the initial and consecutive runs, Melissa makes use of the in-built `say`
 
 You can obtain the access and secret keys of Ivona from [here](https://www.ivona.com/us/account/speechcloud/credentials). 
 
+```
+"twitter": {
+    "access_token": "xxxx", 
+    "consumer_key": "xxxx", 
+    "access_token_secret": "xxxx", 
+    "consumer_secret": "xxxx"
+}, 
+```
 
+Fields for filling in Twitter API details.
+ 
+```
+"music_path": ".",
+```
+
+This is the path where you have kept the music files that you wish to play via voice commands.
+
+```
+"va_gender": "female",
+```
+
+This is the option for customising the gender of your virtual assistant. Setting it either `male` or `female` will effect the voice of the VA.
+
+```
+"gmail": {
+    "password": "", 
+    "address": ""
+}, 
+```
+
+Gmail username and password details for use in a future module.
+
+```
+"actions_db_file": ":memory:",
+```
+
+Do not edit unless you are sure you know what you are doing.
+
+```
+"hotword_detection": "on",
+```
+
+This option enables the hotword detection, the hotword being `Melissa`. This is useful when you want Melissa to enter a passive state when you issue the sleep command instead of quitting. The software will listen for the hotword in the background and re-start Melissa when the hotword is issued. You can change the hotword (or create your own model) by creating a new `.pmdl` file and replacing it with `data/snowboy_resources/Melissa.pmdl`. Instructions on generating a new lmdl file are [here](https://snowboy.kitt.ai).
+
+```
+"memory_db": "./data/memory.db",
+```
+
+Location of the SQLite database that serves as Melissa's permanent memory.
+
+```
+"degrees": "celsius", 
+```
+
+Specifying the units of temperature.
+    
+```
+"city_code": "INXX0096", 
+```
+
+Code of your city according to weather.com
+    
+```
+"pocketsphinx": {
+    "hmm": "hmm/en_us/hub4wsj_sc_8k", 
+    "lm": "lm/sphinx.lm", 
+    "modeldir": "./data/model/", 
+    "dic": "lm/sphinx.dic"
+}, 
+```
+
+Location of the various files required by PocketSphinx to run, do not change the locations unless you know what you are doing.
+
+```
+    "telegram_token": "xxxx", 
+```
+
+Fill in this field with the token to access the HTTP API of Telegram to control Melissa via a Telegram bot. Details on creating a bot and obtaining the API token [here](https://core.telegram.org/bots).
+
+```
+"icloud": {
+    "username": "", 
+    "password": ""
+},
+``` 
+
+iCloud username and password details for the iPhone related modules.
+  
+```
+"city_name": "New Delhi", 
+```
+
+Name of the city where you reside in.
+
+```
+"va_name": "Melissa", 
+```
+
+Name of your VA.
+
+```
+"name": "Tanay",
+```
+
+Your name.
+    
+```
+"modules": "melissa.actions",
+```
+
+Location of the various action modules of Melissa, do not change this location unless you know what you are doing.
+
+``` 
+"stt": "google",
+```
+
+There are four 
+ 
+```
+"imgur": {
+    "client_secret": "xxxx", 
+    "client_id": "xxxx"
+}, 
+```
+
+```
+"telegram_username": "tanay1337",
+```
