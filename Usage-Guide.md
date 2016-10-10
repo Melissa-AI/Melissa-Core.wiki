@@ -82,16 +82,28 @@ today's business news
 business news
 ```
 
-Ask time:
+Ask time, date and day:
 ```
 what is time
 time
+date
+day
 ```
 
 Ask to tell a joke:
 ```
 tell me a joke
 tell joke
+```
+
+Repeat something:
+```
+repeat hello world
+```
+
+Know the spelling:
+```
+spell hacker
 ```
 
 Play shuffled music:
