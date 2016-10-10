@@ -1,1 +1,3 @@
-After forking `Melissa-AI/Melissa-Core` and making the appropriate changes, open an issue and a pull request. After testing the issue/pull request, your request will be merged.
+Kindly open an issue first to discuss the changes that you wish to make to Melissa before starting to work on any feature to avoid redundancy of work. Please create new branches when working on PRs to avoid branch conflicts by the time you finish working on your PR. Kindly rebase all your commits to one after approval to maintain the policy of a single commit per PR. Your PR must pass all the Travis CI checks and tests. After testing the PR manually, your changes will be merged into the main codebase.
+
+Happy hacking, may the source be with you!
