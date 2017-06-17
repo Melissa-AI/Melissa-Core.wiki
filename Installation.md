@@ -5,7 +5,7 @@ Clone the project using `git`. You can install git and other CLI developer tools
 xcode-select --install
 ```
 
-You will need to install [Python Weather API](https://code.google.com/archive/p/python-weather-api/) and Google Chrome. You will also need to install `flac` for OS X. Now run the following commands:
+You will need to install Google Chrome. You will also need to install `flac` for OS X. Now run the following commands:
 
 ```
 git clone https://github.com/Melissa-AI/Melissa-Core.git
