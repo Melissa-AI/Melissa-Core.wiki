@@ -13,7 +13,7 @@ cd Melissa-Core
 pip install -r requirements.txt
 cp data/memory.db.default data/memory.db
 brew install flac
-FLASK_APP=main.py flask run
+FLASK_APP=melissa/__main__.py flask run
 ```
 
 Open `http://127.0.0.1:5000` on Google Chrome.
