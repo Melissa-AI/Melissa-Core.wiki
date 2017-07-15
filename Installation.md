@@ -31,7 +31,7 @@ sudo apt-get install multimedia-jack
 cd Melissa-Core
 pip install -r requirements.txt
 cp data/memory.db.default data/memory.db
-FLASK_APP=main.py flask run
+FLASK_APP=melissa/__main__.py flask run
 ```
 #### For Windows
 Follow the same installation steps as Linux, but take care to add the appropriate environment variables to the path. Melissa might prove to be relatively troublesome to install for Windows users.
