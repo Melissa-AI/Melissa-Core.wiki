@@ -28,6 +28,7 @@ Install `git` and `espeak` using your distribution's package manager or build th
 sudo apt-get install gcc automake autoconf libtool bison swig python-dev libpulse-dev
 sudo apt-get install espeak
 sudo apt-get install multimedia-jack
+git clone https://github.com/Melissa-AI/Melissa-Core.git
 cd Melissa-Core
 pip install -r requirements.txt
 cp data/memory.db.default data/memory.db
