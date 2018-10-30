@@ -32,7 +32,9 @@ sudo apt-get install multimedia-jack
 git clone https://github.com/Melissa-AI/Melissa-Core.git
 cd Melissa-Core
 pip install -r requirements.txt
+cd melissa
 cp data/memory.db.default data/memory.db
+cd ..
 FLASK_APP=melissa/__main__.py flask run
 ```
 #### For Windows
